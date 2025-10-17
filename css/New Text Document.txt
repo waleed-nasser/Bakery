@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#header{
+    width: 100%;
+    height: 900px;
+    background: url(../img/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    /* background-attachment: fixed; */
+}
+#header .navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 20px 100px;
+    background-color: transparent;
+    color: white;
+}
+#header .navbar .logo{
+    float: left;
+    width: 200px;
+    height: 50px;
+}
+#header .navbar .logo img{
+    width: 100%;
+    height: 100%;
+}
+#header .navbar .nav-links{
+    float: right;
+}
+#header .navbar .nav-links ul li{
+    display: inline-block;
+    margin: 0 10px;
+    padding-top: 10px;
+}
+#header .navbar .nav-links ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#header .caption{
+    text-align: center;
+    margin: 200px;
+    color: white;
+}
+#header .caption span{
+    font-size: 22px;
+    /* font-family: ; */
+}
+#header .caption h1{
+    font-size: 60px;
+    text-transform: capitalize;
+
+}
+#header .caption p{
+    font-size: 24px;
+}
+.btn{
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+}
+.btn1{
+    background-color: #8E7754;
+    border-color: #8E7754;
+}
+.btn2{
+    border-color: white;
+    background-color: transparent;
+}
+.btn:hover{
+    color: black;
+    background-color: white;
+}
+#about{
+    width: 100%;
+    height: auto;
+    background-color: #8E7754;
+    padding: 100px 150px;
+    box-sizing: border-box;
+    
+}
+#about .about-lift{
+    width: 40%;
+    
+}
+#about .about-lift img{
+    width: 100%;
+}
+
+
+
+#item{
+    margin-top: 5px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    
+}
+#item h1,h2{
+    text-transform: capitalize;
+}
+.container{
+    width: 30%;
+    font-family: sans-serif;
+    text-align: center;
+    display: inline-block;
+
+}
+.container img{
+    width: 100%;
+}
